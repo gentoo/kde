@@ -18,11 +18,12 @@ KEYWORDS=""
 IUSE=""
 
 DEPEND="
-	dev-libs/libical
+	dev-libs/libical:=
 	>=dev-libs/ktextaddons-2.2.0:6=
 	>=dev-qt/qtbase-${QTMIN}:6[gui,widgets]
 	>=kde-apps/akonadi-${PVCUT}:6=
 	>=kde-apps/akonadi-calendar-${PVCUT}:6=
+	>=kde-apps/grantleetheme-${PVCUT}:6=
 	>=kde-apps/kidentitymanagement-${PVCUT}:6=
 	>=kde-apps/libkdepim-${PVCUT}:6=
 	>=kde-frameworks/kcalendarcore-${KFMIN}:6
