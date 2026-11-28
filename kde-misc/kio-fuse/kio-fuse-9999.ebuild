@@ -4,8 +4,7 @@
 EAPI=8
 
 ECM_TEST="true"
-KFMIN=6.16.0
-QTMIN=6.8.1
+QTMIN=6.11.2
 inherit ecm kde.org linux-info tmpfiles
 
 DESCRIPTION="FUSE interface for KIO"
@@ -23,7 +22,8 @@ IUSE=""
 RESTRICT="test" # depend on fuse kernel module
 
 DEPEND="
-	>=dev-qt/qtbase-${QTMIN}:6[dbus,gui,widgets]
+	>=dev-qt/qtbase-${QTMIN}:6[dbus]
+	>=kde-frameworks/kconfig-${KFMIN}:6
 	>=kde-frameworks/kcoreaddons-${KFMIN}:6
 	>=kde-frameworks/ki18n-${KFMIN}:6
 	>=kde-frameworks/kio-${KFMIN}:6
