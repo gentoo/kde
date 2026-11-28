@@ -19,7 +19,7 @@ IUSE=""
 
 DEPEND="
 	dev-libs/kdiagram:6
-	dev-libs/libical
+	dev-libs/libical:=
 	>=dev-qt/qtbase-${QTMIN}:6[gui,widgets]
 	>=kde-apps/akonadi-${PVCUT}:6=
 	>=kde-apps/akonadi-calendar-${PVCUT}:6=
