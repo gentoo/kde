@@ -33,6 +33,7 @@ DEPEND="
 	>=kde-apps/kmailtransport-${PVCUT}:6=
 	>=kde-apps/kpimtextedit-${PVCUT}:6=
 	>=kde-apps/libkdepim-${PVCUT}:6=
+	>=kde-apps/libkleo-${PVCUT}:6=
 	>=kde-apps/mailimporter-${PVCUT}:6=
 	>=kde-apps/messagelib-${PVCUT}:6=
 	>=kde-apps/pimcommon-${PVCUT}:6=[activities?]
