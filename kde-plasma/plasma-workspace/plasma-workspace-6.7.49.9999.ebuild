@@ -167,6 +167,10 @@ PATCHES=(
 	"${FILESDIR}/${PN}-6.7.6-qtbase-6.12.1.patch" # in 6.8; KDE-bug 526210, bug 987226
 )
 
+pkg_setup() {
+	ecm_mergeorder_bug967008 qtspeech
+}
+
 src_prepare() {
 	ecm_src_prepare
 
