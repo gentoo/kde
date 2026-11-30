@@ -56,8 +56,10 @@ DEPEND="
 	>=media-libs/mlt-7.42.0:=[ffmpeg,frei0r,qt6,sdl,xml]
 	>=media-libs/opentimelineio-0.18.0:=
 "
+# ffmpeg[sdl]: ffmplay (recommended) for some preview jobs
 RDEPEND="${DEPEND}
 	>=kde-frameworks/qqc2-desktop-style-${KFMIN}:6
+	media-video/ffmpeg[sdl]
 	media-video/mediainfo
 "
 BDEPEND="sys-devel/gettext"
