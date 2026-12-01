@@ -81,15 +81,12 @@ fi
 
 case ${PN} in
 	breeze | \
-	kglobalacceld | \
-	kup | \
 	kwayland | \
 	libplasma | \
 	oxygen | \
 	plasma-activities | \
 	plasma-activities-stats | \
-	plasma-integration | \
-	print-manager) ;;
+	plasma-integration) ;;
 	*) RDEPEND+=" !kde-plasma/${PN}:5" ;;
 esac
 
