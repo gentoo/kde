@@ -125,7 +125,7 @@ if $(ver_test -gt 24.01.75) && $(ver_test -lt 26.08.1); then
 fi
 
 # list of applications ported to KF6 post-24.05 having to block SLOT=5
-if $(ver_test -gt 24.07.75); then
+if $(ver_test -gt 24.07.75) && $(ver_test -lt 26.12.0); then
 	case ${PN} in
 		k3b | \
 		kde-dev-scripts | \
@@ -148,7 +148,7 @@ if $(ver_test -gt 24.07.75); then
 fi
 
 # list of applications ported to KF6 post-24.08 having to block SLOT=5
-if $(ver_test -gt 24.11.75); then
+if $(ver_test -gt 24.11.75) && $(ver_test -lt 26.12.2); then
 	case ${PN} in
 		cantor | \
 		kalzium | \
