@@ -16,7 +16,7 @@ IUSE=""
 RESTRICT="test" # bug 574770
 
 # slot op: Uses Qt6::GuiPrivate for qiconloader_p.h, qguiapplication_p.h
-RDEPEND="
+DEPEND="
 	>=dev-qt/qtbase-${QTMIN}:6=[dbus,gui,widgets]
 	>=dev-qt/qtdeclarative-${QTMIN}:6
 	>=dev-qt/qtsvg-${QTMIN}:6
@@ -27,4 +27,6 @@ RDEPEND="
 	=kde-frameworks/ki18n-${KDE_CATV}*:6
 	=kde-frameworks/kwidgetsaddons-${KDE_CATV}*:6
 "
-DEPEND="${RDEPEND}"
+RDEPEND="${DEPEND}
+	dev-util/gtk-update-icon-cache
+"
