@@ -96,7 +96,7 @@ if [[ ${PV} == 99999999 ]]; then
 	SRC_URI="" # override SRC_URI to avoid versioned keys
 	S="${WORKDIR}/${P}" # override sec-keys
 else
-	COMMIT="8426ce7ffa6b922525caa3bd814bcce4225ffe4b"
+	COMMIT=""
 	SRC_URI+="
 		https://invent.kde.org/sysadmin/release-keyring/-/archive/${COMMIT}/release-keyring-${COMMIT}.tar.bz2
 			-> kde-release-keyring-${COMMIT}.tar.bz2
