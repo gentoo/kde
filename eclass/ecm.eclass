@@ -324,9 +324,6 @@ _ecm_buildqch_optional() {
 # @DESCRIPTION:
 # Disable unwanted CMake options if they are present.
 _ecm_disable_unwanted() {
-	if grep -Eq "option.*ENABLE_PCH" CMakeLists.txt; then
-		echo "-DENABLE_PCH=OFF"
-	fi
 	# Backstory: https://mail.kde.org/pipermail/kde-pim/2026-October/049638.html
 	if grep -Eq "option.*USE_FASTER_LINKER" CMakeLists.txt; then
 		echo "-DUSE_FASTER_LINKER=OFF"
@@ -688,6 +685,7 @@ ecm_src_configure() {
 		set(ECM_DISABLE_GIT ON CACHE BOOL "") # *-disable-git-commit-hooks.patch
 
 		set(BUILD_WITH_QT6 ON CACHE BOOL "") # QtVersionOption.cmake: Hard-require Qt6
+		set(ENABLE_PCH OFF CACHE BOOL "") # disable precompiled headers
 		# KDEInstallDirs6 section
 		set(KDE_INSTALL_USE_QT_SYS_PATHS ON CACHE BOOL "") # install mkspecs in same dir as Qt stuff
 		# move handbook outside of doc dir, bug #667138
