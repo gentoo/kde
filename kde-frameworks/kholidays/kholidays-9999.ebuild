@@ -14,8 +14,10 @@ LICENSE="LGPL-2.1+"
 KEYWORDS=""
 IUSE=""
 
-DEPEND=">=dev-qt/qtdeclarative-${QTMIN}:6"
-RDEPEND="${DEPEND}"
+RDEPEND=">=dev-qt/qtdeclarative-${QTMIN}:6"
+DEPEND="${RDEPEND}
+	sys-devel/flex
+"
 BDEPEND="
 	>=dev-qt/qttools-${QTMIN}:6[linguist]
 	>=sys-devel/bison-3.3.2
