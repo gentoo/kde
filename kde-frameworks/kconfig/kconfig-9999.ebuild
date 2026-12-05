@@ -17,7 +17,7 @@ REQUIRED_USE="test? ( qml )"
 RESTRICT="test"
 
 RDEPEND="
-	>=dev-qt/qtbase-${QTMIN}:6[dbus?,gui,xml]
+	>=dev-qt/qtbase-${QTMIN}:6[concurrent,dbus?,gui,xml]
 	qml? ( >=dev-qt/qtdeclarative-${QTMIN}:6 )
 "
 DEPEND="${RDEPEND}
