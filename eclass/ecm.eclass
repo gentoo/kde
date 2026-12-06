@@ -457,8 +457,9 @@ ecm_punt_bogus_dep() {
 
 	sed -e "${first},${last}s/${dep}//" -i CMakeLists.txt || die
 
+	# TODO: bug #988028 - how to detect/exclude multi-component single-line calls here
 	if [[ ${length} -eq 1 ]] ; then
-		sed -e "/find_package\s*(\s*${prefix}\(\s\+[A-Z0-9_\$\s\{\}]*\)*\s*)/Is/^/# removed by ecm.eclass - /" \
+		sed -e "/find_package\s*(\s*${prefix}\(\s\+\(MODULE\|REQUIRED\|CONFIG\|COMPONENTS\|\${[A-Z0-9_]*}\)\)\+\s*)/Is/^/# removed by ecm.eclass - /" \
 			-i CMakeLists.txt || die
 	fi
 }
