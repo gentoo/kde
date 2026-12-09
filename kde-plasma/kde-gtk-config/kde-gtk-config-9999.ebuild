@@ -13,7 +13,7 @@ HOMEPAGE="https://invent.kde.org/plasma/kde-gtk-config"
 LICENSE="GPL-3"
 SLOT="6"
 KEYWORDS=""
-IUSE=""
+IUSE="gtk4"
 
 DEPEND="
 	dev-libs/glib:2
@@ -28,11 +28,19 @@ DEPEND="
 	>=kde-frameworks/kwindowsystem-${KFMIN}:6
 	>=kde-plasma/kdecoration-${KDE_CATV}:6
 	x11-libs/gtk+:3
+	gtk4? ( gui-libs/gtk:4 )
 "
 RDEPEND="${DEPEND}
 	x11-misc/xsettingsd
 "
 BDEPEND="dev-lang/sassc"
+
+src_configure() {
+	local mycmakeargs=(
+		-DBUILD_GTK4_PREVIEW=$(usex gtk4)
+	)
+	ecm_src_configure
+}
 
 pkg_postinst() {
 	xdg_pkg_postinst

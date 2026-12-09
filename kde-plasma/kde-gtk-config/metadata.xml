@@ -9,4 +9,7 @@
 		<bugs-to>https://bugs.kde.org/</bugs-to>
 		<remote-id type="kde-invent">plasma/kde-gtk-config</remote-id>
 	</upstream>
+	<use>
+		<flag name="gtk4">Build the GTK4 (<pkg>gui-libs/gtk</pkg>) theme previewer</flag>
+	</use>
 </pkgmetadata>
