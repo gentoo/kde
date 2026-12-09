@@ -1,0 +1,47 @@
+From a6b8811a1fa980d9c8dae347fd50d11c49adbdd8 Mon Sep 17 00:00:00 2001
+From: Kai Uwe Broulik <kde@privat.broulik.de>
+Date: Tue, 8 Dec 2026 20:27:53 +0100
+Subject: [PATCH] Remove unused KIO dependency
+
+The old widgets UI is no more and the command is just run through QProcess these days.
+---
+ CMakeLists.txt                        | 2 +-
+ daemon/actions/bundled/CMakeLists.txt | 4 ++--
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 634a15b2c..12020aeac 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -44,11 +44,11 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
+     IdleTime
+     ItemModels
+     GlobalAccel
+-    KIO
+     Kirigami
+     KCMUtils
+     Notifications
+     Runner
++    Service
+     Solid
+     XmlGui
+ )
+diff --git a/daemon/actions/bundled/CMakeLists.txt b/daemon/actions/bundled/CMakeLists.txt
+index e4cf7c98b..ffa952ece 100644
+--- a/daemon/actions/bundled/CMakeLists.txt
++++ b/daemon/actions/bundled/CMakeLists.txt
+@@ -28,9 +28,9 @@ target_dbus_files(powerdevil_keyboardbrightnesscontrolaction
+     keyboardbrightnesscontrol.h PowerDevil::BundledActions::KeyboardBrightnessControl)
+ 
+ add_powerdevil_bundled_action(dimdisplay)
+-add_powerdevil_bundled_action(runscript KF6::KIOCore KF6::KIOWidgets)
++add_powerdevil_bundled_action(runscript)
+ 
+-add_powerdevil_bundled_action(suspendsession KF6::KIOCore KF6::KIOWidgets)
++add_powerdevil_bundled_action(suspendsession)
+ target_dbus_files(powerdevil_suspendsessionaction
+     org.kde.Solid.PowerManagement.Actions.SuspendSession.xml
+     suspendsession.h PowerDevil::BundledActions::SuspendSession)
+-- 
+GitLab
+
