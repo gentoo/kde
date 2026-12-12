@@ -22,6 +22,7 @@ RESTRICT="test"
 
 DEPEND="
 	>=dev-qt/qtbase-${QTMIN}:6[dbus,gui,network,widgets,xml]
+	>=dev-qt/qtdeclarative-${QTMIN}:6
 	>=dev-qt/qtsvg-${QTMIN}:6
 	kde-apps/libkexiv2:6
 	>=kde-frameworks/karchive-${KFMIN}:6
