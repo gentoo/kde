@@ -33,7 +33,7 @@ REQUIRED_USE="|| ( app kpart )"
 # qtbase:= Qt6GuiPrivate
 DEPEND="
 	>=dev-libs/kirigami-addons-1.11:6
-	>=dev-libs/libghostty-vt-1.0.1:=
+	>=dev-libs/libghostty-vt-1.1.0:=
 	>=dev-qt/qtbase-${QTMIN}:6=[concurrent,dbus,gui,network,widgets]
 	>=dev-qt/qtdeclarative-${QTMIN}:6
 	>=dev-qt/qtsvg-${QTMIN}:6
