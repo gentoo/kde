@@ -17,7 +17,7 @@ LICENSE="GPL-2"
 SLOT="6"
 KEYWORDS=""
 IUSE="+bwscheduler +downloadorder +infowidget +ipfilter +logviewer +magnetgenerator
-+mediaplayer rss +scanfolder +shutdown +stats +upnp +webengine +zeroconf"
++mediaplayer +scanfolder +shutdown +stats +upnp +webengine +zeroconf"
 
 DEPEND="
 	>=dev-qt/qtbase-${QTMIN}:6[dbus,gui,network,widgets,xml]
@@ -45,13 +45,12 @@ DEPEND="
 		>=dev-qt/qtmultimedia-${QTMIN}:6
 		>=media-libs/taglib-1.5:=
 	)
-	rss? (
+	stats? ( >=kde-frameworks/kplotting-${KFMIN}:6 )
+	upnp? ( >=kde-frameworks/kcompletion-${KFMIN}:6 )
+	webengine? (
 		>=dev-qt/qtwebengine-${QTMIN}:6
 		>=kde-frameworks/syndication-${KFMIN}:6
 	)
-	stats? ( >=kde-frameworks/kplotting-${KFMIN}:6 )
-	upnp? ( >=kde-frameworks/kcompletion-${KFMIN}:6 )
-	webengine? ( >=dev-qt/qtwebengine-${QTMIN}:6 )
 	zeroconf? ( >=kde-frameworks/kdnssd-${KFMIN}:6 )
 "
 RDEPEND="${DEPEND}
@@ -74,11 +73,11 @@ src_configure() {
 		-DENABLE_MAGNETGENERATOR_PLUGIN=$(usex magnetgenerator)
 		$(cmake_use_find_package mediaplayer Taglib)
 		$(cmake_use_find_package mediaplayer Qt6Multimedia)
-		$(cmake_use_find_package rss KF6Syndication)
 		-DENABLE_SCANFOLDER_PLUGIN=$(usex scanfolder)
 		-DENABLE_SHUTDOWN_PLUGIN=$(usex shutdown)
 		-DENABLE_STATS_PLUGIN=$(usex stats)
 		-DENABLE_UPNP_PLUGIN=$(usex upnp)
+		$(cmake_use_find_package webengine KF6Syndication)
 		-DENABLE_SEARCH_PLUGIN=$(usex webengine)
 		-DENABLE_ZEROCONF_PLUGIN=$(usex zeroconf)
 	)
