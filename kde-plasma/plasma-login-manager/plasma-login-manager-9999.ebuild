@@ -43,6 +43,7 @@ DEPEND="
 	>=kde-plasma/libplasma-${KDE_CATV}:6=
 	>=kde-plasma/plasma-workspace-${KDE_CATV}:6
 	>=sys-apps/systemd-255:=[pam]
+	sys-auth/polkit-qt
 	sys-libs/pam
 	x11-libs/libXau
 "
