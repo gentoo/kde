@@ -57,6 +57,12 @@ BDEPEND="
 	virtual/pkgconfig
 "
 
+# Rust
+QA_FLAGS_IGNORED="
+	usr/lib.*/security/pam_plasmalogin_loadkey.so
+	usr/libexec/plasma-login-failure
+"
+
 pkg_setup() {
 	local CONFIG_CHECK="~DRM"
 	use kernel_linux && linux-info_pkg_setup
