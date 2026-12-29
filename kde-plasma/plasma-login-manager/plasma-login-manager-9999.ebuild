@@ -113,7 +113,7 @@ src_install() {
 	insinto /etc/plasmalogin.conf.d/
 	doins "${S}"/01gentoo.conf
 
-	newpamd "${FILESDIR}"/plasmalogin.pam plasmalogin
+	newpamd "${FILESDIR}"/plasmalogin.pam-r1 plasmalogin
 	newpamd "${FILESDIR}"/plasmalogin-autologin.pam plasmalogin-autologin
 	newpamd "${FILESDIR}"/plasmalogin-greeter.pam plasmalogin-greeter
 }
