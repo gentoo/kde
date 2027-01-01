@@ -6,8 +6,8 @@ EAPI=8
 ECM_DESIGNERPLUGIN="true"
 ECM_QTHELP="false" # TODO: Port to ECMGenerateQDoc
 ECM_TEST="true"
-KFMIN=6.26.0
-QTMIN=6.10.1
+KFMIN=6.31.0
+QTMIN=6.11.2
 inherit ecm kde.org
 
 DESCRIPTION="Various text handling addons"
@@ -49,13 +49,11 @@ RDEPEND="${DEPEND}
 
 src_configure() {
 	local mycmakeargs=(
-		# We don't do PCH in Gentoo, too unreliable
-		-DENABLE_PCH=OFF
 		-DENABLE_WARN_OUTDATED=OFF
-		-DWARNINGS_AS_ERRORS=OFF
 		$(cmake_use_find_package speech Qt6TextToSpeech)
 		# TODO: unpackaged vosk, kaldi (bugs #919236, 919234)
 		-DSPEAK_TO_TEXT_VOSK_PLUGIN=OFF
+		-DBERGAMOT_TRANSLATOR_PLUGIN=OFF
 	)
 	ecm_src_configure
 }
