@@ -21,6 +21,7 @@ RESTRICT="test" # bug 926456; requires akonadi server
 
 DEPEND="
 	dev-cpp/gpgmepp:=
+	>=dev-libs/kirigami-addons-1.15:6
 	dev-libs/qgpgme:=
 	>=dev-libs/qtkeychain-0.16.0:=
 	>=dev-qt/qtbase-${QTMIN}:6[dbus,gui,widgets,xml]
