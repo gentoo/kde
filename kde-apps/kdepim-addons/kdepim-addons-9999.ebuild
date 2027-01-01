@@ -56,6 +56,7 @@ RDEPEND="
 	>=kde-frameworks/kconfigwidgets-${KFMIN}:6
 	>=kde-frameworks/kcontacts-${KFMIN}:6
 	>=kde-frameworks/kcoreaddons-${KFMIN}:6
+	>=kde-frameworks/kcrash-${KFMIN}:6
 	>=kde-frameworks/kdbusaddons-${KFMIN}:6
 	>=kde-frameworks/kdeclarative-${KFMIN}:6
 	>=kde-frameworks/kguiaddons-${KFMIN}:6
@@ -77,6 +78,11 @@ RDEPEND="
 "
 DEPEND="${RDEPEND}"
 BDEPEND="test? ( sys-apps/dbus )"
+
+src_prepare() {
+	ecm_src_prepare
+	ecm_punt_kf_module Notifications # only for OPTION_ADD_MPCPROTOCOL
+}
 
 src_configure() {
 	local mycmakeargs=(
