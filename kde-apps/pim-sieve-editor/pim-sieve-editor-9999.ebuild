@@ -15,10 +15,10 @@ DESCRIPTION="Assistant for editing IMAP Sieve filters"
 LICENSE="GPL-2+ handbook? ( FDL-1.2+ )"
 SLOT="6/$(ver_cut 1-2)"
 KEYWORDS=""
-IUSE="telemetry"
+IUSE="speech telemetry"
 
 DEPEND="
-	>=dev-libs/ktextaddons-2.1.2:6=
+	>=dev-libs/ktextaddons-2.2.1:6=[speech?]
 	>=dev-libs/qtkeychain-0.16.0:=
 	>=dev-qt/qtbase-${QTMIN}:6[gui,network,widgets]
 	>=kde-apps/akonadi-${PVCUT}:6=
@@ -47,6 +47,7 @@ RDEPEND="${DEPEND}"
 
 src_configure() {
 	local mycmakeargs=(
+		$(cmake_use_find_package speech KF6TextSpeechToText)
 		$(cmake_use_find_package telemetry KF6UserFeedback)
 	)
 
