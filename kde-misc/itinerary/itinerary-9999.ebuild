@@ -25,7 +25,7 @@ DEPEND="
 	>=dev-libs/kosmindoormap-${PVCUT}:6=
 	>=dev-libs/kpublictransport-${PVCUT}:6=
 	dev-libs/qcoro[network]
-	>=dev-libs/qtkeychain-0.14.2:=[qt6(+)]
+	>=dev-libs/qtkeychain-0.16:=
 	>=dev-qt/qtbase-${QTMIN}:6=[dbus,gui,network,widgets]
 	>=dev-qt/qtdeclarative-${QTMIN}:6
 	>=dev-qt/qtlocation-${QTMIN}:6
@@ -41,6 +41,7 @@ DEPEND="
 	>=kde-frameworks/kholidays-${KFMIN}:6
 	>=kde-frameworks/ki18n-${KFMIN}:6
 	>=kde-frameworks/kitemmodels-${KFMIN}:6
+	>=kde-frameworks/kmime-${KFMIN}:6
 	>=kde-frameworks/knotifications-${KFMIN}:6
 	>=kde-frameworks/kunitconversion-${KFMIN}:6
 	>=kde-frameworks/kwindowsystem-${KFMIN}:6
