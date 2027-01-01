@@ -20,6 +20,7 @@ IUSE="activities speech telemetry"
 
 RDEPEND="
 	>=dev-libs/ktextaddons-2.1.2:6=[speech?]
+	>=dev-libs/qtkeychain-0.16.0:=
 	>=dev-qt/qtbase-${QTMIN}:6[dbus,gui,network,widgets,xml]
 	>=dev-qt/qtwebengine-${QTMIN}:6[widgets]
 	>=kde-apps/grantleetheme-${PVCUT}:6=
