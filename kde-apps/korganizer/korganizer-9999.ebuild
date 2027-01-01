@@ -68,7 +68,6 @@ BDEPEND="test? ( >=kde-apps/akonadi-${PVCUT}:6[tools] )"
 
 src_configure() {
 	local mycmakeargs=(
-		-DENABLE_PCH=OFF # no thanks.
 		-DOPTION_USE_PLASMA_ACTIVITIES=$(usex activities)
 		$(cmake_use_find_package telemetry KF6UserFeedback)
 	)
