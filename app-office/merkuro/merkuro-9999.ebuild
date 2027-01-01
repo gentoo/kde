@@ -24,7 +24,7 @@ RESTRICT="test"
 DEPEND="
 	dev-cpp/gpgmepp:=
 	>=dev-libs/kirigami-addons-1.4.0:6
-	>=dev-qt/qtbase-${QTMIN}:6[dbus,gui]
+	>=dev-qt/qtbase-${QTMIN}:6[dbus,gui,network]
 	>=dev-qt/qtdeclarative-${QTMIN}:6
 	>=dev-qt/qtlocation-${QTMIN}:6
 	>=dev-qt/qtsvg-${QTMIN}:6
@@ -42,7 +42,6 @@ DEPEND="
 	>=kde-apps/mimetreeparser-${PVCUT}:6=
 	>=kde-apps/pimcommon-${PVCUT}:6=
 	>=kde-frameworks/kcalendarcore-${KFMIN}:6
-	>=kde-frameworks/kconfigwidgets-${KFMIN}:6
 	>=kde-frameworks/kcontacts-${KFMIN}:6
 	>=kde-frameworks/kcoreaddons-${KFMIN}:6
 	>=kde-frameworks/kcrash-${KFMIN}:6
@@ -57,6 +56,7 @@ DEPEND="
 	>=kde-frameworks/knotifications-${KFMIN}:6
 	>=kde-frameworks/kwindowsystem-${KFMIN}:6
 	>=kde-frameworks/kxmlgui-${KFMIN}:6
+	>=kde-frameworks/purpose-${KFMIN}:6
 	plasma? ( kde-plasma/libplasma:6= )
 "
 # Qt5Compat.GraphicalEffects usage in multiple QML files
